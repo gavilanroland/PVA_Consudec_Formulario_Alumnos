@@ -1,0 +1,18 @@
+# Carpetas de configuración y compilación
+.vs/
+bin/
+obj/
+
+# Archivos de usuario y solución
+*.csproj.user
+*.sln
+
+# Archivos de base de datos y SQL
+*.sql
+
+# Archivos fuente y recursos (si no querés trackearlos)
+*.Designer.cs
+*.resx
+
+# Otros archivos fuente (solo si no querés incluirlos en el repo)
+# *.cs
